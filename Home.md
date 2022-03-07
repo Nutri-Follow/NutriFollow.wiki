@@ -9,6 +9,7 @@ O Nutri Follow é uma ferramenta que visa otimizar o acompanhamento que os Nutri
 
 https://docs.google.com/spreadsheets/d/1GntYT8nEUDzMCDdhqTCHX4SLjbShD-cjVB2mazb9j_U/edit?usp=sharing
 https://drive.google.com/file/d/1V1CZIjvJD8QIlyekKUj_d19WUka4OqyD/view?usp=sharing
+[Lean Canvas - Canvas.pdf](https://github.com/Nutri-Follow/NutriFollow/files/8201041/Lean.Canvas.-.Canvas.pdf)
 
 <img src="https://user-images.githubusercontent.com/49219250/156899798-8136cd5e-98a4-4f43-9028-aeaa2776e375.png" height="400">
 
