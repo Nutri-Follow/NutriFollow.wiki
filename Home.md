@@ -1,5 +1,7 @@
 # Nutri Follow 🗃️
 
+### Negócio
+
 ##### O Nutri Follow é uma ferramenta que visa otimizar o acompanhamento que os Nutricionistas realizam com seus Pacientes. Nele o Paciente preenche os dados das atividades diárias propostas de forma fácil e o Nutricionista recebe os relatórios que precisa.
 
 
