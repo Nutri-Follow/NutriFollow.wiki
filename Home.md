@@ -8,7 +8,7 @@ O Nutri Follow é uma ferramenta que visa otimizar o acompanhamento que os Nutri
 **Lean Canvas** 📑
 
 https://docs.google.com/spreadsheets/d/1GntYT8nEUDzMCDdhqTCHX4SLjbShD-cjVB2mazb9j_U/edit?usp=sharing
-
+https://drive.google.com/file/d/1V1CZIjvJD8QIlyekKUj_d19WUka4OqyD/view?usp=sharing
 
 <img src="https://user-images.githubusercontent.com/49219250/156899798-8136cd5e-98a4-4f43-9028-aeaa2776e375.png" height="400">
 
@@ -24,5 +24,7 @@ https://docs.google.com/presentation/d/1mlfblC6xCrICXI2zS53VtmkPBsMPgfvv9Yx4FDUv
 **Matriz de Avaliação de Valor** 🆚
 
 https://docs.google.com/spreadsheets/d/1EuLlhTqlBDsMRwyDuFweGz4P631C6UT9--j5VPTNItc/edit?usp=sharing
+https://drive.google.com/file/d/1fzCNBuOb8rApX5bmntAMyvcvPXgwt84A/view?usp=sharing
 
+![Matriz de avaliação de valor](https://drive.google.com/file/d/1fzCNBuOb8rApX5bmntAMyvcvPXgwt84A/view?usp=sharing)
 ![image](https://user-images.githubusercontent.com/49219250/156899604-72ec5512-72f2-4c7a-b67b-cc117017a29b.png)
