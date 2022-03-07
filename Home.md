@@ -26,5 +26,5 @@ https://docs.google.com/presentation/d/1mlfblC6xCrICXI2zS53VtmkPBsMPgfvv9Yx4FDUv
 https://docs.google.com/spreadsheets/d/1EuLlhTqlBDsMRwyDuFweGz4P631C6UT9--j5VPTNItc/edit?usp=sharing
 https://drive.google.com/file/d/1fzCNBuOb8rApX5bmntAMyvcvPXgwt84A/view?usp=sharing
 
-![Matriz de avaliação de valor](https://drive.google.com/file/d/1fzCNBuOb8rApX5bmntAMyvcvPXgwt84A/view?usp=sharing)
+![Matriz de Avaliação de Valor](https://user-images.githubusercontent.com/44104354/157121968-277efda0-09d7-4a96-a636-ddd4b047bcc3.jpg)
 ![image](https://user-images.githubusercontent.com/49219250/156899604-72ec5512-72f2-4c7a-b67b-cc117017a29b.png)
