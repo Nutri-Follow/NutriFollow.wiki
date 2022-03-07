@@ -6,8 +6,8 @@ O Nutri Follow é uma ferramenta que visa otimizar o acompanhamento que os Nutri
 
 **Pitch** 📓
 
-https://docs.google.com/presentation/d/1mlfblC6xCrICXI2zS53VtmkPBsMPgfvv9Yx4FDUv8Pg/edit?usp=sharing
-
+https://docs.google.com/presentation/d/1mlfblC6xCrICXI2zS53VtmkPBsMPgfvv9Yx4FDUv8Pg/edit?usp=sharing <br>
+https://youtu.be/pKWAdxv6RRo <br>
 <img src="https://user-images.githubusercontent.com/49219250/156899471-6571ccdd-f7e6-401a-aed6-138da08fb15f.png" height="400">
 
 
