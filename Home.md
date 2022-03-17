@@ -22,3 +22,9 @@ https://youtu.be/iPARzvgxnwU <br>
 https://drive.google.com/file/d/1fzCNBuOb8rApX5bmntAMyvcvPXgwt84A/view?usp=sharing
 
 ![Matriz de Avaliação de Valor](https://user-images.githubusercontent.com/44104354/157138174-40309e77-b144-4db6-9083-b4e337342bb0.png)
+
+**Protótipo**
+[Protótipo do figma](https://www.figma.com/file/XWH2447IGFxw40SDDUlws7/Nutri-Follow?node-id=0%3A1)
+
+**Histórias**
+[Histórias no pivotaltracker](https://www.pivotaltracker.com/n/projects/2558195)
