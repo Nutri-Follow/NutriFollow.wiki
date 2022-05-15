@@ -30,7 +30,7 @@ https://drive.google.com/file/d/1fzCNBuOb8rApX5bmntAMyvcvPXgwt84A/view?usp=shari
 [Histórias no pivotaltracker](https://www.pivotaltracker.com/n/projects/2558195)
 
 **Diagrama do banco**
-![diagrama do banco](![](https://drive.google.com/file/d/1AtUQkDVzZiJItBcqZZDHhupjS-lXGjvo/view?usp=sharing))
+![diagrama do banco](https://drive.google.com/file/d/1AtUQkDVzZiJItBcqZZDHhupjS-lXGjvo/view?usp=sharing)
 
 
 **Arquitetura do sistema**
